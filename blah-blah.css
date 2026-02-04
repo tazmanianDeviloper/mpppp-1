@@ -1,0 +1,37 @@
+*{
+    margin:0;
+    box-sizing: border-box;
+}
+
+#page-wrapper{
+    width: 80vw;
+    background-color: burlywood;
+    margin: 0 auto;
+}
+
+#nav-main{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+
+main{
+    /*at least 100vh*/
+    height: 100vh;
+    text-align: center;
+    width: 70%;
+}
+
+nav{
+    width: 30%;
+    background-color: aquamarine;
+}
+
+nav ul{
+    padding-left: 0;
+    list-style: none;
+}
+
+header, footer{
+    background-color: cornflowerblue;
+}
